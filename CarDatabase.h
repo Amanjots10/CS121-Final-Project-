@@ -1,7 +1,7 @@
 #ifndef CARDATABASE_H
 #define CARDATABASE_H
 #include "Car.h"
-class CarDataBase { 
+class CarDatabase { 
 	private: 
 		Car cars[50];
 		int count; 

@@ -2,7 +2,7 @@
 #define CAR_H
 #include "Vehicle.h"
 
-class car : public Vehicle { 
+class Car : public Vehicle { 
 	private: 
 		int carID; 
 		double engineSize; 
@@ -12,8 +12,8 @@ class car : public Vehicle {
 		std::string condition; 
 		double price; 
 	public: 
-		car(); 
-		car(int id, std::string b, std::string m, int y,
+		Car(); 
+		Car(int id, std::string b, std::string m, int y,
 		    double e, std::string f, std::string t,
                     int mi, std::string c, double p);
 		int getCarID(); 

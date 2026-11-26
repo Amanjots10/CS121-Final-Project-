@@ -8,7 +8,7 @@ CarDatabase::CarDatabase() {
 }
 
 bool CarDatabase::loadCars() {
-    std::ifstream file("Carinfo.csv");
+    std::ifstream file("CarInfo.csv");
 
     if (!file) {
         std::cout << "File not found!" << std::endl;
@@ -18,7 +18,7 @@ bool CarDatabase::loadCars() {
     count = 0;
     std::string line;
 
-    // Skip the first line
+    
     std::getline(file, line);
 
     while (count < 50 && std::getline(file, line)) {

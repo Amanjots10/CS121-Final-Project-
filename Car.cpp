@@ -1,6 +1,5 @@
 #include "Car.h"
 #include <iostream>
-#include <iomanip>
 
 Car::Car() : Vehicle() {
     carID = 0;
@@ -65,7 +64,5 @@ void Car::displayDetails() {
     std::cout << "Transmission: " << transmission << std::endl;
     std::cout << "Mileage: " << mileage << std::endl;
     std::cout << "Condition: " << condition << std::endl;
-
-    std::cout << "Price: $" << std::fixed
-              << std::setprecision(2) << price << std::endl;
+    std::cout << "Price: $" << price << std::endl;
 }
