@@ -64,12 +64,13 @@ classDiagram
     }
 
     class CarDatabase {
-        -cars: vector~Car~
+        -cars: Car[50]
+        -count: int
         +CarDatabase()
-        +loadCars() bool
-        +searchByBrand(brand) vector~Car~
-        +findCarByID(id) Car*
-        +displayCars() void
+        +loadCars(): bool
+        +searchByBrand(brand): bool
+        +findCarByID(id,brand):bool
+        +displayCars(): void
     }
 
     class CarSystem {
