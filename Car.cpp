@@ -66,3 +66,4 @@ void Car::displayDetails() {
     std::cout << "Condition: " << condition << std::endl;
     std::cout << "Price: $" << price << std::endl;
 }
+

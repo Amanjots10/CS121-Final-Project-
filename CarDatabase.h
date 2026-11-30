@@ -13,4 +13,3 @@ class CarDatabase {
 		void displayCars(); 
 }; 
 #endif
-

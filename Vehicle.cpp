@@ -27,4 +27,3 @@ void Vehicle::displayDetails() {
 	std::cout << "Model: " << model << std::endl; 
 	std::cout << "Year: " << year << std::endl; 
 } 
-
